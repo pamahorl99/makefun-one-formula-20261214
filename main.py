@@ -1,5 +1,7 @@
 import os
 
+# One reusable formula (995 chars): face, style and light locks, template
+# slots with defaults, one character in three scenes, quality checklist.
 ENTRY = """SAME FACE: paste verbatim; swap only [slots].
 FACE LOCK (never reword): Maya, 34, heart-shaped face, wide-set almond hazel eyes, straight dark brows, small straight nose, full lower lip, mole on left cheek, warm-olive skin with pores, black centre-part bob, widow's peak.
 STYLE+LIGHT LOCK: editorial photo, 85mm, shallow depth; ivory/terracotta/deep-teal palette; soft warm 3200K key camera-left 45°, cool teal rim right, gentle contrast, fine grain, no plastic skin.
